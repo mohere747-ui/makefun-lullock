@@ -5,6 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { buildDossier, DossierError } = require('./vendor/makefun-game.ts');
 
+// Lullock hands in a static game with no build step.
 const here = __dirname;
 const out = process.env.MAKEFUN_OUTPUT_DIR || '/output';
 
