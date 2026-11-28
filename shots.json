@@ -1,0 +1,6 @@
+[
+  { "name": "1-begin.jpg", "query": "?shot=begin" },
+  { "name": "2-dimming.jpg", "query": "?shot=dimming" },
+  { "name": "3-breathe-in.jpg", "query": "?shot=breathing" },
+  { "name": "4-breathe-out.jpg", "query": "?shot=breathout" }
+]
