@@ -1,7 +1,7 @@
 // Shared palette, easing and a small deterministic random source for Lullock.
 // One job: give every other module the same calm colours and the same soft curves.
 
-export const NIGHT_TOP = [28, 38, 78];
+export const NIGHT_TOP = [40, 54, 108];
 export const NIGHT_BOTTOM = [5, 7, 17];
 export const MOON = [247, 233, 205];
 export const RING = [154, 170, 216];

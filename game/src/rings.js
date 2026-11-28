@@ -63,7 +63,7 @@ export function drawRings(ctx, cx, cy, rings, light, selected) {
 
     // Two faint grooves give each ring a little depth without any bright edges.
     ctx.lineWidth = 1.4;
-    ctx.strokeStyle = rgba(RING, (settled ? 0.2 : 0.13) * light + (chosen ? 0.16 : 0));
+    ctx.strokeStyle = rgba(RING, (settled ? 0.3 : 0.2) * light + (chosen ? 0.16 : 0));
     ctx.beginPath();
     ctx.arc(cx, cy, radius, 0, 6.283);
     ctx.stroke();
@@ -79,7 +79,7 @@ export function drawRings(ctx, cx, cy, rings, light, selected) {
       const y1 = cy + Math.sin(a) * (radius - 4);
       const x2 = cx + Math.cos(a) * (radius + 4);
       const y2 = cy + Math.sin(a) * (radius + 4);
-      ctx.strokeStyle = rgba(RING, 0.18 * light + (chosen ? 0.1 : 0));
+      ctx.strokeStyle = rgba(RING, 0.26 * light + (chosen ? 0.1 : 0));
       ctx.lineWidth = 1.2;
       ctx.beginPath();
       ctx.moveTo(x1, y1);
@@ -92,7 +92,7 @@ export function drawRings(ctx, cx, cy, rings, light, selected) {
     const bx = cx + Math.cos(a) * radius;
     const by = cy + Math.sin(a) * radius;
     const glow = 0.55 + 0.45 * smooth(ring.settleGlow);
-    drawBead(ctx, bx, by, 5.2, settled ? ACCENT : MOON, glow * (0.55 + 0.45 * light));
+    drawBead(ctx, bx, by, 6.5, settled ? ACCENT : MOON, glow * (0.55 + 0.45 * light));
   }
 
   // The still star at twelve o'clock, the same resting place for every ring.
@@ -106,10 +106,10 @@ export function drawRings(ctx, cx, cy, rings, light, selected) {
   ctx.fill();
   ctx.fillStyle = rgba(MOON, 0.85 * light + 0.1);
   ctx.beginPath();
-  ctx.moveTo(cx, sy - 6);
-  ctx.lineTo(cx + 5, sy);
-  ctx.lineTo(cx, sy + 6);
-  ctx.lineTo(cx - 5, sy);
+  ctx.moveTo(cx, sy - 8);
+  ctx.lineTo(cx + 6, sy);
+  ctx.lineTo(cx, sy + 8);
+  ctx.lineTo(cx - 6, sy);
   ctx.closePath();
   ctx.fill();
 }
